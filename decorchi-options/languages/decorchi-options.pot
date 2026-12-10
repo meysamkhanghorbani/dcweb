@@ -1,0 +1,371 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Decorchi Options 0.2.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "\"%s\" is required."
+msgstr ""
+
+msgid "% of order (fee)"
+msgstr ""
+
+msgid "1. Apply to"
+msgstr ""
+
+msgid "2. Quantity, cartons and tiered pricing"
+msgstr ""
+
+msgid "3. Fields and extra fees"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Add % per unit"
+msgstr ""
+
+msgid "Add choice"
+msgstr ""
+
+msgid "Add field"
+msgstr ""
+
+msgid "Add option group"
+msgstr ""
+
+msgid "Add per carton"
+msgstr ""
+
+msgid "Add per unit"
+msgstr ""
+
+msgid "Add the fields buyers will see. Every priced choice or field can add a per-unit amount, a per-carton amount or a named one-time fee (for example \"Logo setup\")."
+msgstr ""
+
+msgid "Add tier"
+msgstr ""
+
+msgid "All option groups"
+msgstr ""
+
+msgid "Always show"
+msgstr ""
+
+msgid "Amount off per unit"
+msgstr ""
+
+msgid "Applies to"
+msgstr ""
+
+msgid "Button group"
+msgstr ""
+
+msgid "Cartons"
+msgstr ""
+
+msgid "Cartons only"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Checkbox list"
+msgstr ""
+
+msgid "Choices"
+msgstr ""
+
+msgid "Choose image"
+msgstr ""
+
+msgid "Choose..."
+msgstr ""
+
+msgid "Color"
+msgstr ""
+
+msgid "Color swatches"
+msgstr ""
+
+msgid "Could not update the price. Please try again."
+msgstr ""
+
+msgid "Decorchi Options"
+msgstr ""
+
+msgid "Decorchi Options requires WooCommerce."
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Default value"
+msgstr ""
+
+msgid "Down"
+msgstr ""
+
+msgid "Drop or choose your file (PNG, JPG, WebP, PDF)"
+msgstr ""
+
+msgid "Dropdown"
+msgstr ""
+
+msgid "Each carton contains %d units."
+msgstr ""
+
+msgid "Edit option group"
+msgstr ""
+
+msgid "Enable quantity rules for this group"
+msgstr ""
+
+msgid "English label"
+msgstr ""
+
+msgid "Estimated total"
+msgstr ""
+
+msgid "Exclude categories"
+msgstr ""
+
+msgid "Exclude products"
+msgstr ""
+
+msgid "Fee name in cart (optional)"
+msgstr ""
+
+msgid "Fields"
+msgstr ""
+
+msgid "File is too large."
+msgstr ""
+
+msgid "File upload (logo)"
+msgstr ""
+
+msgid "Fixed unit price"
+msgstr ""
+
+msgid "From (quantity)"
+msgstr ""
+
+msgid "Help text"
+msgstr ""
+
+msgid "Image ID"
+msgstr ""
+
+msgid "Image choice"
+msgstr ""
+
+msgid "In cartons when selling by cartons only, otherwise in units."
+msgstr ""
+
+msgid "Label"
+msgstr ""
+
+msgid "Maximum"
+msgstr ""
+
+msgid "Minimum"
+msgstr ""
+
+msgid "Minimum order"
+msgstr ""
+
+msgid "Minimum order is %d units."
+msgstr ""
+
+msgid "Minimum order: %d units."
+msgstr ""
+
+msgid "No file received."
+msgstr ""
+
+msgid "No price"
+msgstr ""
+
+msgid "None yet."
+msgstr ""
+
+msgid "Number input"
+msgstr ""
+
+msgid "One-time fee"
+msgstr ""
+
+msgid "Option group"
+msgstr ""
+
+msgid "Option groups"
+msgstr ""
+
+msgid "Order: lower \"Order\" value runs first. If several groups apply, their fields are combined and the first group with quantity rules enabled wins."
+msgstr ""
+
+msgid "Percent off"
+msgstr ""
+
+msgid "Price"
+msgstr ""
+
+msgid "Price rule"
+msgstr ""
+
+msgid "Price tier"
+msgstr ""
+
+msgid "Price tiers"
+msgstr ""
+
+msgid "Price type"
+msgstr ""
+
+msgid "Product not found."
+msgstr ""
+
+msgid "Quantity"
+msgstr ""
+
+msgid "Quantity must be a multiple of %d units (whole cartons)."
+msgstr ""
+
+msgid "Radio buttons"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Required"
+msgstr ""
+
+msgid "Saving"
+msgstr ""
+
+msgid "Search products..."
+msgstr ""
+
+msgid "Sell by"
+msgstr ""
+
+msgid "Session expired. Reload the page and try again."
+msgstr ""
+
+msgid "Show only if"
+msgstr ""
+
+msgid "Single checkbox (add-on)"
+msgstr ""
+
+msgid "Slider (knob)"
+msgstr ""
+
+msgid "Specific products"
+msgstr ""
+
+msgid "Step"
+msgstr ""
+
+msgid "Tags"
+msgstr ""
+
+msgid "Taxable"
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "Text area"
+msgstr ""
+
+msgid "The group applies to a product if it is in a selected category (sub-categories included), has a selected tag, or is picked below."
+msgstr ""
+
+msgid "The uploaded file for \"%s\" is invalid or expired. Please upload it again."
+msgstr ""
+
+msgid "Tier \"from\" counts"
+msgstr ""
+
+msgid "Too many uploads. Please wait a few minutes."
+msgstr ""
+
+msgid "Total units"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Unit label (e.g. cm)"
+msgstr ""
+
+msgid "Unit price"
+msgstr ""
+
+msgid "Units"
+msgstr ""
+
+msgid "Units only"
+msgstr ""
+
+msgid "Units or cartons (buyer chooses)"
+msgstr ""
+
+msgid "Units per carton"
+msgstr ""
+
+msgid "Unsupported file type. Use PNG, JPG, WebP or PDF."
+msgstr ""
+
+msgid "Up"
+msgstr ""
+
+msgid "Uploading..."
+msgstr ""
+
+msgid "Value"
+msgstr ""
+
+msgid "Whole cartons"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "carton"
+msgstr ""
+
+msgid "cartons"
+msgstr ""
+
+msgid "is"
+msgstr ""
+
+msgid "is filled"
+msgstr ""
+
+msgid "is not"
+msgstr ""
+
+msgid "more to unlock the next price"
+msgstr ""
+
+msgid "of order"
+msgstr ""
+
+msgid "one-time"
+msgstr ""
+
+msgid "per carton"
+msgstr ""
+
+msgid "qty rules"
+msgstr ""
+
+msgid "unit"
+msgstr ""
+
+msgid "units"
+msgstr ""
+
