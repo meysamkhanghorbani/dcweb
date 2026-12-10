@@ -1,0 +1,686 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Decorchi Core 0.3.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "%1$s off your cart over %2$s"
+msgstr ""
+
+msgid "%s off prices"
+msgstr ""
+
+msgid "%s off your cart"
+msgstr ""
+
+msgid "1. What"
+msgstr ""
+
+msgid "2. Who"
+msgstr ""
+
+msgid "3. Which products (product rules)"
+msgstr ""
+
+msgid "A valid mobile number is required for partner accounts."
+msgstr ""
+
+msgid "Accent color"
+msgstr ""
+
+msgid "Account type"
+msgstr ""
+
+msgid "Active discount rules"
+msgstr ""
+
+msgid "Add company"
+msgstr ""
+
+msgid "Add discount rule"
+msgstr ""
+
+msgid "Add group"
+msgstr ""
+
+msgid "Add notification"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Adds a \"Partner price\" field to products. It replaces the base price for partners."
+msgstr ""
+
+msgid "Advanced"
+msgstr ""
+
+msgid "All products"
+msgstr ""
+
+msgid "All statuses"
+msgstr ""
+
+msgid "All users"
+msgstr ""
+
+msgid "Allow partner registration"
+msgstr ""
+
+msgid "Amount off"
+msgstr ""
+
+msgid "Announce new products automatically"
+msgstr ""
+
+msgid "Applied to every product for approved partners, before other rules."
+msgstr ""
+
+msgid "Applies only to customers and partners; staff roles are not changed."
+msgstr ""
+
+msgid "Applies to the Decorchi Options tier table on product pages."
+msgstr ""
+
+msgid "Approve"
+msgstr ""
+
+msgid "Approve automatically"
+msgstr ""
+
+msgid "Audience"
+msgstr ""
+
+msgid "Audience and link"
+msgstr ""
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Average order"
+msgstr ""
+
+msgid "Bakery or confectionery"
+msgstr ""
+
+msgid "Base partner discount: %s%%."
+msgstr ""
+
+msgid "Browse the shop"
+msgstr ""
+
+msgid "Business"
+msgstr ""
+
+msgid "Business details"
+msgstr ""
+
+msgid "Business type"
+msgstr ""
+
+msgid "Buyer"
+msgstr ""
+
+msgid "Cafe or restaurant"
+msgstr ""
+
+msgid "Cart discount (when cart reaches an amount)"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Change status to %s"
+msgstr ""
+
+msgid "Comfortable"
+msgstr ""
+
+msgid "Compact"
+msgstr ""
+
+msgid "Companies"
+msgstr ""
+
+msgid "Company"
+msgstr ""
+
+msgid "Company details"
+msgstr ""
+
+msgid "Company or shop name"
+msgstr ""
+
+msgid "Company or shop name is required for partner accounts."
+msgstr ""
+
+msgid "Company-wide orders are visible to the company admin."
+msgstr ""
+
+msgid "Corporate gifts"
+msgstr ""
+
+msgid "Creates a notification when a product is published for the first time."
+msgstr ""
+
+msgid "Customer"
+msgstr ""
+
+msgid "Customer group"
+msgstr ""
+
+msgid "Customer groups"
+msgstr ""
+
+msgid "Customer type"
+msgstr ""
+
+msgid "Customers"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Decor or gift shop"
+msgstr ""
+
+msgid "Decorchi"
+msgstr ""
+
+msgid "Decorchi Core requires WooCommerce."
+msgstr ""
+
+msgid "Decorchi overview"
+msgstr ""
+
+msgid "Decorchi settings"
+msgstr ""
+
+msgid "Default group for approved partners"
+msgstr ""
+
+msgid "Default partner discount (%)"
+msgstr ""
+
+msgid "Delete all plugin data on uninstall"
+msgstr ""
+
+msgid "Density"
+msgstr ""
+
+msgid "Discount"
+msgstr ""
+
+msgid "Discount rule"
+msgstr ""
+
+msgid "Discounts"
+msgstr ""
+
+msgid "Done."
+msgstr ""
+
+msgid "Edit company"
+msgstr ""
+
+msgid "Edit discount rule"
+msgstr ""
+
+msgid "Edit group"
+msgstr ""
+
+msgid "Edit notification"
+msgstr ""
+
+msgid "Email and password: use \"Account details\". Signed in as %s."
+msgstr ""
+
+msgid "Email digest of new products"
+msgstr ""
+
+msgid "Email me about new products"
+msgstr ""
+
+msgid "Enable per-product partner price"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Everyone"
+msgstr ""
+
+msgid "Everyone (including guests)"
+msgstr ""
+
+msgid "Exclude categories"
+msgstr ""
+
+msgid "Exclude products"
+msgstr ""
+
+msgid "Export CSV"
+msgstr ""
+
+msgid "Figures use up to 500 recent orders and refresh every 10 minutes."
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "Fixed price %s per unit"
+msgstr ""
+
+msgid "Fixed unit price (product rules)"
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Groups"
+msgstr ""
+
+msgid "Guests"
+msgstr ""
+
+msgid "Hello %s"
+msgstr ""
+
+msgid "In production"
+msgstr ""
+
+msgid "Ink"
+msgstr ""
+
+msgid "Items"
+msgstr ""
+
+msgid "Job title"
+msgstr ""
+
+msgid "Label shown to buyers"
+msgstr ""
+
+msgid "Latest"
+msgstr ""
+
+msgid "Latest order"
+msgstr ""
+
+msgid "Let users choose panel appearance (mode, accent, density)"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Link (optional)"
+msgstr ""
+
+msgid "Link expired. Go back and try again."
+msgstr ""
+
+msgid "Lower runs first."
+msgstr ""
+
+msgid "Manual approval"
+msgstr ""
+
+msgid "Members"
+msgstr ""
+
+msgid "Minimum cart total (cart rules)"
+msgstr ""
+
+msgid "Mobile number"
+msgstr ""
+
+msgid "Mode"
+msgstr ""
+
+msgid "Monthly"
+msgstr ""
+
+msgid "Monthly spend"
+msgstr ""
+
+msgid "Monthly spend, last 12 months"
+msgstr ""
+
+msgid "Most purchased"
+msgstr ""
+
+msgid "My offers"
+msgstr ""
+
+msgid "My orders"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "New arrivals at %s"
+msgstr ""
+
+msgid "New partner request"
+msgstr ""
+
+msgid "New product audience"
+msgstr ""
+
+msgid "New product: %s"
+msgstr ""
+
+msgid "No active offers right now."
+msgstr ""
+
+msgid "No data yet."
+msgstr ""
+
+msgid "No members yet. Assign the company on each user profile."
+msgstr ""
+
+msgid "No notifications yet."
+msgstr ""
+
+msgid "No orders found."
+msgstr ""
+
+msgid "No orders yet."
+msgstr ""
+
+msgid "No pending requests."
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "None yet."
+msgstr ""
+
+msgid "Not allowed."
+msgstr ""
+
+msgid "Notification"
+msgstr ""
+
+msgid "Notifications"
+msgstr ""
+
+msgid "Ocean"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Offers"
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Order again"
+msgstr ""
+
+msgid "Order number"
+msgstr ""
+
+msgid "Order statuses that allow \"Order again\""
+msgstr ""
+
+msgid "Orders"
+msgstr ""
+
+msgid "Orders (30 days)"
+msgstr ""
+
+msgid "Orders by status"
+msgstr ""
+
+msgid "Orders per page"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Owner (company admin)"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Panel appearance"
+msgstr ""
+
+msgid "Panel sections"
+msgstr ""
+
+msgid "Partner"
+msgstr ""
+
+msgid "Partner (wholesale / business)"
+msgstr ""
+
+msgid "Partner approval"
+msgstr ""
+
+msgid "Partner discount"
+msgstr ""
+
+msgid "Partner price"
+msgstr ""
+
+msgid "Partner requests"
+msgstr ""
+
+msgid "Partners"
+msgstr ""
+
+msgid "Partners only"
+msgstr ""
+
+msgid "Pending partner"
+msgstr ""
+
+msgid "Pending requests"
+msgstr ""
+
+msgid "Percent off"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Pre-order"
+msgstr ""
+
+msgid "Preferred language"
+msgstr ""
+
+msgid "Preparing and packing"
+msgstr ""
+
+msgid "Pricing and discounts"
+msgstr ""
+
+msgid "Priority"
+msgstr ""
+
+msgid "Product price discount"
+msgstr ""
+
+msgid "Profile"
+msgstr ""
+
+msgid "Profile saved."
+msgstr ""
+
+msgid "Quick links"
+msgstr ""
+
+msgid "Ready"
+msgstr ""
+
+msgid "Recent company orders"
+msgstr ""
+
+msgid "Registered"
+msgstr ""
+
+msgid "Registration / tax ID (optional)"
+msgstr ""
+
+msgid "Reject"
+msgstr ""
+
+msgid "Removes discounts, groups, companies, notifications and user preferences."
+msgstr ""
+
+msgid "Revenue"
+msgstr ""
+
+msgid "Revenue, last 30 days"
+msgstr ""
+
+msgid "Roles"
+msgstr ""
+
+msgid "Rule type"
+msgstr ""
+
+msgid "SMS about new products (if enabled by the shop)"
+msgstr ""
+
+msgid "Save profile"
+msgstr ""
+
+msgid "Saved with discounts"
+msgstr ""
+
+msgid "Schedule"
+msgstr ""
+
+msgid "Search customers..."
+msgstr ""
+
+msgid "Search products..."
+msgstr ""
+
+msgid "Sent only to users who opted in. For large lists use a dedicated mail service."
+msgstr ""
+
+msgid "Session expired. Go back and try again."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show original price struck through"
+msgstr ""
+
+msgid "Shows an account type choice (customer or partner) on the registration form."
+msgstr ""
+
+msgid "Specific products"
+msgstr ""
+
+msgid "Specific users (personal discount)"
+msgstr ""
+
+msgid "Stack them in priority order"
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Sunset"
+msgstr ""
+
+msgid "Tags"
+msgstr ""
+
+msgid "The owner can see orders and statistics of all company members in their panel."
+msgstr ""
+
+msgid "To"
+msgstr ""
+
+msgid "Top partners"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Total purchases"
+msgstr ""
+
+msgid "Unsubscribe:"
+msgstr ""
+
+msgid "Use only the highest priority"
+msgstr ""
+
+msgid "Use the best (lowest price)"
+msgstr ""
+
+msgid "Used instead of the regular price for approved partners. Leave empty to use the regular price."
+msgstr ""
+
+msgid "User panel"
+msgstr ""
+
+msgid "Valid until %s"
+msgstr ""
+
+msgid "View"
+msgstr ""
+
+msgid "Weekly"
+msgstr ""
+
+msgid "When several discounts match"
+msgstr ""
+
+msgid "Who sees quantity price tiers"
+msgstr ""
+
+msgid "You are an approved partner: partner prices are shown across the shop."
+msgstr ""
+
+msgid "You are not linked to a company."
+msgstr ""
+
+msgid "You are unsubscribed from new-product emails."
+msgstr ""
+
+msgid "Your orders, offers and notices in one place."
+msgstr ""
+
+msgid "Your partner account is approved"
+msgstr ""
+
+msgid "Your partner request"
+msgstr ""
+
+msgid "Your partner request could not be approved at this time. Your regular customer account stays active."
+msgstr ""
+
+msgid "Your partner request is being reviewed. Until then you see regular customer prices."
+msgstr ""
+
