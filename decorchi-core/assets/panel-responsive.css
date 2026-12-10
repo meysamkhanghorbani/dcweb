@@ -1,0 +1,318 @@
+/* Decorchi Core: responsive and mobile layer for the account panel. */
+
+.dc-panel-responsive .woocommerce-MyAccount-content,
+.dc-panel-responsive .woocommerce-MyAccount-navigation {
+	min-width: 0;
+}
+
+.dc-panel-responsive img,
+.dc-panel-responsive svg,
+.dc-panel-responsive table {
+	max-width: 100%;
+}
+
+/* ---- status bar ---- */
+
+.dcp-status {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-block-end: 16px;
+	padding: 12px 16px;
+	border-radius: var(--dc-radius, 18px);
+	border: 1.5px solid var(--dc-ink, #051F20);
+	background: var(--dc-surface, #fff);
+	font-size: 13.5px;
+	line-height: 1.7;
+}
+
+.dcp-status--pending {
+	background: #FFF6DC;
+	border-color: #B4871F;
+	color: #4A3708;
+	display: block;
+}
+
+.dcp-status--pending strong {
+	display: block;
+	font-size: 14.5px;
+	margin-block-end: 2px;
+}
+
+.dcp-status__chip {
+	display: inline-block;
+	padding: 3px 12px;
+	border-radius: 999px;
+	background: var(--dc-mist, #DAF1DE);
+	border: 1px solid var(--dc-ink, #051F20);
+	font-weight: 700;
+	font-size: 12.5px;
+}
+
+.dcp-save-card {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	margin-block-start: 12px;
+	padding: 14px 18px;
+	border-radius: var(--dc-radius, 18px);
+	border: 1.5px solid var(--dc-ink, #051F20);
+	background: var(--dc-mist, #DAF1DE);
+}
+
+.dcp-save-card span {
+	font-size: 12.5px;
+	color: var(--dc-muted, #4A5A52);
+}
+
+.dcp-save-card b {
+	font-size: 19px;
+	font-weight: 800;
+}
+
+/* ---- touch targets ---- */
+
+.dc-panel-responsive .dcp-actions .button,
+.dc-panel-responsive .dcp-pager a,
+.dc-panel-responsive .woocommerce-MyAccount-navigation li a {
+	min-height: 40px;
+}
+
+/* ---- tablet ---- */
+
+@media (max-width: 1024px) {
+	.dcp-hi,
+	.dcp-qa,
+	.dcp-tr,
+	.dcp-ch {
+		grid-column: span 12;
+	}
+
+	.dcp-k {
+		grid-column: span 6;
+	}
+
+	.dcp-art {
+		width: 104px;
+	}
+}
+
+/* ---- small tablet and large phone ---- */
+
+@media (max-width: 782px) {
+	.dc-panel-responsive .woocommerce-account .woocommerce {
+		padding: 14px;
+		border-radius: 18px;
+	}
+
+	.dc-panel-responsive .woocommerce-MyAccount-navigation {
+		margin-block-end: 14px;
+	}
+
+	.dc-panel-responsive .woocommerce-MyAccount-navigation ul {
+		display: flex;
+		gap: 8px;
+		overflow-x: auto;
+		padding-block-end: 6px;
+		scroll-snap-type: x proximity;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	.dc-panel-responsive .woocommerce-MyAccount-navigation li {
+		flex: 0 0 auto;
+		scroll-snap-align: start;
+	}
+
+	.dc-panel-responsive .woocommerce-MyAccount-navigation li a {
+		white-space: nowrap;
+		border-color: var(--dc-soft, #E1E6E7);
+	}
+
+	.dcp-bento {
+		gap: 10px;
+	}
+
+	.dcp-hi {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.dcp-art {
+		display: none;
+	}
+
+	.dcp-filter {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 8px;
+	}
+
+	.dcp-filter select,
+	.dcp-filter input {
+		width: 100%;
+		min-width: 0;
+	}
+
+	.dcp-filter button,
+	.dcp-filter .button,
+	.dcp-filter .dcp-link {
+		grid-column: span 2;
+	}
+
+	/* orders table becomes cards */
+	.dc-panel-responsive .dcp-scroll {
+		overflow: visible;
+	}
+
+	.dc-panel-responsive .dcp-table,
+	.dc-panel-responsive .dcp-table tbody,
+	.dc-panel-responsive .dcp-table tr,
+	.dc-panel-responsive .dcp-table td {
+		display: block;
+		width: 100%;
+	}
+
+	.dc-panel-responsive .dcp-table thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+
+	.dc-panel-responsive .dcp-table tr {
+		margin-block-end: 10px;
+		padding: 12px 14px;
+		border: 1.5px solid var(--dc-soft, #E1E6E7);
+		border-radius: var(--dc-radius, 16px);
+		background: var(--dc-surface, #fff);
+	}
+
+	.dc-panel-responsive .dcp-table td {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 12px;
+		padding: 6px 0;
+		border: 0;
+		white-space: normal;
+		text-align: start;
+	}
+
+	.dc-panel-responsive .dcp-table td::before {
+		content: attr(data-label);
+		flex: 0 0 42%;
+		font-size: 12px;
+		font-weight: 700;
+		color: var(--dc-muted, #4A5A52);
+	}
+
+	.dc-panel-responsive .dcp-table td:empty {
+		display: none;
+	}
+
+	.dc-panel-responsive .dcp-table td .dcp-actions {
+		flex-wrap: wrap;
+		justify-content: flex-end;
+	}
+
+	.dcp-feed li {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 6px;
+	}
+
+	.dcp-steps {
+		overflow-x: auto;
+		padding-block-end: 4px;
+	}
+}
+
+/* ---- phone ---- */
+
+@media (max-width: 600px) {
+	.dcp-k {
+		grid-column: span 6;
+		padding: 10px 12px;
+	}
+
+	.dcp-k b {
+		font-size: 17px;
+	}
+
+	.dcp-hi h2 {
+		font-size: 18px;
+	}
+
+	.dcp-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.dcp-cards {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.dcp-chart {
+		min-height: 150px;
+	}
+}
+
+/* ---- small phone ---- */
+
+@media (max-width: 420px) {
+	.dcp-k,
+	.dcp-cards {
+		grid-column: span 12;
+		grid-template-columns: 1fr;
+	}
+
+	.dcp-filter {
+		grid-template-columns: 1fr;
+	}
+
+	.dcp-filter button,
+	.dcp-filter .button,
+	.dcp-filter .dcp-link {
+		grid-column: span 1;
+	}
+
+	.dcp-actions {
+		width: 100%;
+	}
+
+	.dcp-actions .button {
+		flex: 1 1 auto;
+		text-align: center;
+	}
+}
+
+/* ---- accessibility ---- */
+
+.dc-panel-responsive :focus-visible {
+	outline: 2px solid var(--dc-primary, #0B6B47);
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.dc-panel-responsive * {
+		transition-duration: .01ms !important;
+		animation-duration: .01ms !important;
+	}
+}
+
+@media print {
+	.woocommerce-MyAccount-navigation,
+	.dcp-filter,
+	.dcp-actions,
+	.dcp-pager {
+		display: none !important;
+	}
+
+	.dcp-t,
+	.dcp-card {
+		border: 1px solid #999;
+	}
+}
