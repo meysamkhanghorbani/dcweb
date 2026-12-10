@@ -1,0 +1,475 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Decorchi Builder 0.1.2\n"
+"Language: fa_IR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "%d of 5"
+msgstr "%d از ۵"
+
+msgid "Accent (mint)"
+msgstr "مکمل (نعنایی)"
+
+msgid "Add %1$s more to get %2$s"
+msgstr "%1$s دیگر اضافه کنید تا %2$s بگیرید"
+
+msgid "Add collection"
+msgstr "افزودن مجموعه"
+
+msgid "Alert"
+msgstr "هشدار"
+
+msgid "Appearance"
+msgstr "ظاهر"
+
+msgid "Arches"
+msgstr "قوس‌ها"
+
+msgid "Audience call to action"
+msgstr "دعوت به اقدام بر اساس مخاطب"
+
+msgid "Auto scroll"
+msgstr "پیمایش خودکار"
+
+msgid "Badge color"
+msgstr "رنگ نشان"
+
+msgid "Badge text"
+msgstr "متن نشان"
+
+msgid "Become a partner"
+msgstr "همکار شوید"
+
+msgid "Best price"
+msgstr "خوش‌قیمت"
+
+msgid "Best seller"
+msgstr "پرفروش"
+
+msgid "Best sellers"
+msgstr "پرفروش‌ها"
+
+msgid "Best selling"
+msgstr "پرفروش‌ترین"
+
+msgid "Blocks"
+msgstr "بلوک‌ها"
+
+msgid "Button link"
+msgstr "لینک دکمه"
+
+msgid "Button text"
+msgstr "متن دکمه"
+
+msgid "Buying for a business?"
+msgstr "برای کسب‌وکار می‌خرید؟"
+
+msgid "Carousel"
+msgstr "کاروسل"
+
+msgid "Cart total needed"
+msgstr "جمع سبد لازم"
+
+msgid "Category"
+msgstr "دسته"
+
+msgid "Clean (soft)"
+msgstr "تمیز (نرم)"
+
+msgid "Collection"
+msgstr "مجموعه"
+
+msgid "Collections"
+msgstr "مجموعه‌ها"
+
+msgid "Colors"
+msgstr "رنگ‌ها"
+
+msgid "Company member"
+msgstr "عضو شرکت"
+
+msgid "Copyright line (empty = automatic)"
+msgstr "خط کپی‌رایت (خالی = خودکار)"
+
+msgid "Corner roundness"
+msgstr "گوشه‌ها"
+
+msgid "Countdown offer"
+msgstr "پیشنهاد تایمردار"
+
+msgid "Create account"
+msgstr "ساخت حساب"
+
+msgid "Customer"
+msgstr "مشتری"
+
+msgid "Cut grid"
+msgstr "شبکه برش"
+
+msgid "Decorchi"
+msgstr "دکورچی"
+
+msgid "Decorchi Builder requires WooCommerce."
+msgstr "سازنده دکورچی به ووکامرس نیاز دارد."
+
+msgid "Decorchi appearance"
+msgstr "ظاهر دکورچی"
+
+msgid "Decorchi pattern"
+msgstr "الگوی دکورچی"
+
+msgid "Discount rule"
+msgstr "قاعده تخفیف"
+
+msgid "Edit collection"
+msgstr "ویرایش مجموعه"
+
+msgid "Enabled"
+msgstr "فعال"
+
+msgid "End date of a discount rule"
+msgstr "پایان یک قاعده تخفیف"
+
+msgid "Ends at (site time)"
+msgstr "پایان (وقت سایت)"
+
+msgid "Everyone (fallback)"
+msgstr "همه (پیش‌فرض)"
+
+msgid "Featured"
+msgstr "ویژه"
+
+msgid "Fixed end date"
+msgstr "تاریخ پایان ثابت"
+
+msgid "Font source"
+msgstr "منبع فونت"
+
+msgid "Footer"
+msgstr "فوتر"
+
+msgid "Footer text"
+msgstr "متن فوتر"
+
+msgid "Google Fonts (Vazirmatn and Outfit, needs access to Google)"
+msgstr "گوگل‌فونت (وزیرمتن و Outfit؛ نیاز به دسترسی به گوگل)"
+
+msgid "Grid"
+msgstr "شبکه"
+
+msgid "Guest (not signed in)"
+msgstr "مهمان (وارد نشده)"
+
+msgid "Halftone dots"
+msgstr "نقطه‌های هافتون"
+
+msgid "Header"
+msgstr "هدر"
+
+msgid "Headline"
+msgstr "تیتر"
+
+msgid "Hide out of stock"
+msgstr "مخفی‌کردن ناموجودها"
+
+msgid "Hours"
+msgstr "ساعت"
+
+msgid "Ink"
+msgstr "مرکب"
+
+msgid "Kerf lines"
+msgstr "خطوط برش"
+
+msgid "Large"
+msgstr "بزرگ"
+
+msgid "Laser waves"
+msgstr "موج لیزر"
+
+msgid "Latest reviews"
+msgstr "آخرین نظرات"
+
+msgid "Layered contour"
+msgstr "کانتور لایه‌ای"
+
+msgid "Layout"
+msgstr "چیدمان"
+
+msgid "Limited"
+msgstr "محدود"
+
+msgid "Limited-time offer"
+msgstr "پیشنهاد محدود زمانی"
+
+msgid "Line-art comic (bold outlines, hard shadows)"
+msgstr "لاین‌آرت کمیک (خطوط ضخیم، سایه سخت)"
+
+msgid "Link"
+msgstr "لینک"
+
+msgid "Link (optional)"
+msgstr "لینک (اختیاری)"
+
+msgid "Local files in the theme fonts folder"
+msgstr "فایل‌های محلی در پوشه fonts تم"
+
+msgid "Logo"
+msgstr "لوگو"
+
+msgid "Logos"
+msgstr "لوگوها"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Minimum rating"
+msgstr "حداقل امتیاز"
+
+msgid "Mint"
+msgstr "نعنایی"
+
+msgid "My orders"
+msgstr "سفارش‌های من"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Neon"
+msgstr "نئون"
+
+msgid "Neon (use sparingly)"
+msgstr "نئون (کم استفاده شود)"
+
+msgid "New"
+msgstr "جدید"
+
+msgid "Newest"
+msgstr "جدیدترین"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "No products match this source yet."
+msgstr "هنوز محصولی با این منبع نیست."
+
+msgid "No reviews yet."
+msgstr "هنوز نظری نیست."
+
+msgid "None"
+msgstr "هیچ"
+
+msgid "Not allowed."
+msgstr "مجاز نیست."
+
+msgid "Number"
+msgstr "تعداد"
+
+msgid "Number of products"
+msgstr "تعداد محصولات"
+
+msgid "Offer"
+msgstr "پیشنهاد"
+
+msgid "On sale"
+msgstr "تخفیف‌دار"
+
+msgid "Order again in one tap"
+msgstr "با یک لمس دوباره سفارش دهید"
+
+msgid "Our partners"
+msgstr "همکاران ما"
+
+msgid "Page background (light grey)"
+msgstr "پس‌زمینه صفحه (طوسی روشن)"
+
+msgid "Page layout is built with Elementor: use the Decorchi widgets and the \"Decorchi pattern\" control on any section."
+msgstr "چیدمان صفحه با المنتور ساخته می‌شود: از ویجت‌های دکورچی و گزینه «الگوی دکورچی» روی هر سکشن استفاده کنید."
+
+msgid "Partner"
+msgstr "همکار"
+
+msgid "Partner logos"
+msgstr "لوگوی همکاران"
+
+msgid "Pattern"
+msgstr "الگو"
+
+msgid "Per-visitor countdown (restarts)"
+msgstr "تایمر هر بازدیدکننده (از نو شروع می‌شود)"
+
+msgid "Previous"
+msgstr "قبلی"
+
+msgid "Primary (deep green)"
+msgstr "اصلی (سبز عمیق)"
+
+msgid "Prize"
+msgstr "جایزه"
+
+msgid "Product IDs"
+msgstr "شناسه محصولات"
+
+msgid "Product IDs (comma separated)"
+msgstr "شناسه محصولات (با کاما)"
+
+msgid "Product carousel"
+msgstr "کاروسل محصولات"
+
+msgid "Product columns (desktop)"
+msgstr "ستون محصول (دسکتاپ)"
+
+msgid "Product page"
+msgstr "صفحه محصول"
+
+msgid "Products"
+msgstr "محصولات"
+
+msgid "Products per page"
+msgstr "تعداد محصول در صفحه"
+
+msgid "Ready to ship"
+msgstr "آماده ارسال"
+
+msgid "Register and see wholesale prices"
+msgstr "ثبت‌نام کنید و قیمت عمده را ببینید"
+
+msgid "Requires Decorchi Core."
+msgstr "به هسته دکورچی نیاز دارد."
+
+msgid "Reviews"
+msgstr "نظرات"
+
+msgid "Reward"
+msgstr "جایزه"
+
+msgid "Reward progress"
+msgstr "پیشرفت جایزه"
+
+msgid "Saved."
+msgstr "ذخیره شد."
+
+msgid "Scroll automatically"
+msgstr "پیمایش خودکار"
+
+msgid "Shop"
+msgstr "فروشگاه"
+
+msgid "Shop the offer"
+msgstr "خرید با پیشنهاد"
+
+msgid "Show WhatsApp and Telegram order buttons"
+msgstr "نمایش دکمه‌های سفارش واتساپ و تلگرام"
+
+msgid "Show badge on product cards"
+msgstr "نمایش نشان روی کارت محصول"
+
+msgid "Show language switcher"
+msgstr "نمایش تغییر زبان"
+
+msgid "Show search"
+msgstr "نمایش جستجو"
+
+msgid "Show the top bar (phone, WhatsApp, menu)"
+msgstr "نمایش نوار بالا (تلفن، واتساپ، منو)"
+
+msgid "Show to"
+msgstr "نمایش به"
+
+msgid "Small"
+msgstr "کوچک"
+
+msgid "Source"
+msgstr "منبع"
+
+msgid "Sticky header"
+msgstr "هدر چسبان"
+
+msgid "Strength"
+msgstr "شدت"
+
+msgid "Style"
+msgstr "سبک"
+
+msgid "System fonts only"
+msgstr "فقط فونت‌های سیستم"
+
+msgid "Tag"
+msgstr "برچسب"
+
+msgid "Text"
+msgstr "متن"
+
+msgid "Text when ended"
+msgstr "متن پس از پایان"
+
+msgid "This offer has ended."
+msgstr "این پیشنهاد تمام شد."
+
+msgid "Timer"
+msgstr "تایمر"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "View all"
+msgstr "مشاهده همه"
+
+msgid "View all link"
+msgstr "لینک مشاهده همه"
+
+msgid "Visible columns (desktop)"
+msgstr "ستون‌های قابل‌مشاهده (دسکتاپ)"
+
+msgid "Visual style"
+msgstr "سبک ظاهری"
+
+msgid "What buyers say"
+msgstr "خریداران چه می‌گویند"
+
+msgid "Yes"
+msgstr "بله"
+
+msgid "You unlocked %s!"
+msgstr "%s را باز کردید!"
+
+msgid "a free gift"
+msgstr "یک هدیه رایگان"
+
+msgid "days"
+msgstr "روز"
+
+msgid "hours"
+msgstr "ساعت"
+
+msgid "min"
+msgstr "دقیقه"
+
+msgid "sec"
+msgstr "ثانیه"
+
+msgid "— choose —"
+msgstr "— انتخاب —"
+
+msgid "Concentric rings"
+msgstr "حلقه‌های هم‌مرکز"
+
+msgid "Cube lattice"
+msgstr "مشبک مکعبی"
+
+msgid "Girih star"
+msgstr "ستاره گره‌چینی"
+
+msgid "Kerf slots"
+msgstr "شیار برش"
+
+msgid "Low-poly grid"
+msgstr "شبکه چندضلعی"
+
+msgid "Quarter circles (brand)"
+msgstr "ربع‌دایره (برند)"
+
+msgid "Tile print"
+msgstr "کاشی"
+
