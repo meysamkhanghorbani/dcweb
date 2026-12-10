@@ -1,0 +1,306 @@
+/* Decorchi affiliate panel inside the WooCommerce account area. */
+
+.dc-aff {
+	--dc-aff-ink: var(--dc-ink, #051F20);
+	--dc-aff-primary: var(--dc-primary, #0B6B47);
+	--dc-aff-mist: var(--dc-mist, #DAF1DE);
+	--dc-aff-soft: var(--dc-soft, #E1E6E7);
+	--dc-aff-muted: var(--dc-muted, #62706A);
+	color: var(--dc-aff-ink);
+}
+
+.dc-aff__muted {
+	color: var(--dc-aff-muted);
+	font-size: 13px;
+	line-height: 1.9;
+}
+
+/* Cards */
+
+.dc-aff__cards {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+	margin-bottom: 22px;
+}
+
+.dc-aff__card {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 16px;
+	border-radius: 16px;
+	border: 1px solid var(--dc-aff-soft);
+	background: #fff;
+}
+
+.dc-aff__card--good {
+	border-color: rgba(11, 107, 71, .3);
+	background: linear-gradient(160deg, rgba(218, 241, 222, .6), #fff);
+}
+
+.dc-aff__card-label {
+	font-size: 12px;
+	font-weight: 800;
+	letter-spacing: .03em;
+	color: var(--dc-aff-muted);
+}
+
+.dc-aff__card-value {
+	font-size: clamp(18px, 2.4vw, 24px);
+	line-height: 1.2;
+}
+
+.dc-aff__card-hint {
+	font-size: 11.5px;
+	color: var(--dc-aff-muted);
+}
+
+/* Boxes */
+
+.dc-aff__box {
+	margin-bottom: 20px;
+	padding: 20px;
+	border-radius: 18px;
+	border: 1px solid var(--dc-aff-soft);
+	background: #fff;
+}
+
+.dc-aff__box h3 {
+	margin: 0 0 10px;
+	font-size: 16px;
+}
+
+/* Copy rows */
+
+.dc-aff__copy {
+	margin-bottom: 14px;
+}
+
+.dc-aff__copy label {
+	display: block;
+	margin-bottom: 5px;
+	font-size: 12px;
+	font-weight: 800;
+	color: var(--dc-aff-muted);
+}
+
+.dc-aff__copy-row {
+	display: flex;
+	gap: 8px;
+}
+
+.dc-aff__copy-row input {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding: 10px 12px;
+	border: 1px solid var(--dc-aff-soft);
+	border-radius: 12px;
+	background: #F7F9F7;
+	font-size: 13px;
+}
+
+.dc-aff__copy-btn {
+	flex: 0 0 auto;
+	min-width: 84px;
+	padding: 10px 16px;
+	border: 0;
+	border-radius: 12px;
+	background: var(--dc-aff-ink);
+	color: #fff;
+	font: inherit;
+	font-weight: 800;
+	cursor: pointer;
+	transition: background .18s;
+}
+
+.dc-aff__copy-btn.is-copied {
+	background: var(--dc-aff-primary);
+}
+
+/* Tier progress */
+
+.dc-aff__tier {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 28px;
+	margin-bottom: 14px;
+}
+
+.dc-aff__tier span {
+	display: block;
+	margin-bottom: 3px;
+	font-size: 12px;
+	font-weight: 800;
+}
+
+.dc-aff__tier b {
+	font-size: 20px;
+}
+
+.dc-aff__bar {
+	height: 10px;
+	margin-bottom: 10px;
+	border-radius: 999px;
+	background: var(--dc-aff-mist);
+	overflow: hidden;
+}
+
+.dc-aff__bar span {
+	display: block;
+	height: 100%;
+	border-radius: 999px;
+	background: var(--dc-aff-primary);
+	transition: width .6s ease;
+}
+
+/* Notices and form */
+
+.dc-aff__notice {
+	margin: 0;
+	padding: 12px 16px;
+	border-radius: 14px;
+	background: rgba(255, 214, 102, .14);
+	border: 1px solid rgba(255, 214, 102, .4);
+	font-size: 13.5px;
+	line-height: 1.85;
+}
+
+.dc-aff__form label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 12px;
+	font-weight: 800;
+	color: var(--dc-aff-muted);
+}
+
+.dc-aff__form textarea {
+	width: 100%;
+	padding: 12px 14px;
+	border: 1px solid var(--dc-aff-soft);
+	border-radius: 14px;
+	font: inherit;
+	font-size: 14px;
+	resize: vertical;
+}
+
+.dc-aff__submit {
+	margin-top: 12px;
+	min-height: 46px;
+	padding-inline: 26px;
+	border-radius: 999px;
+	background: var(--dc-aff-primary);
+	color: #fff;
+	font-weight: 850;
+	border: 0;
+	cursor: pointer;
+}
+
+/* Tables */
+
+.dc-aff__table-wrap {
+	overflow-x: auto;
+}
+
+.dc-aff__table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13.5px;
+}
+
+.dc-aff__table th,
+.dc-aff__table td {
+	padding: 10px 12px;
+	text-align: start;
+	border-bottom: 1px solid var(--dc-aff-soft);
+}
+
+.dc-aff__table th {
+	font-size: 12px;
+	font-weight: 800;
+	color: var(--dc-aff-muted);
+}
+
+.dc-aff__pill {
+	display: inline-flex;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 11.5px;
+	font-weight: 800;
+	background: var(--dc-aff-soft);
+	color: var(--dc-aff-ink);
+	white-space: nowrap;
+}
+
+.dc-aff__pill--payable,
+.dc-aff__pill--paid {
+	background: var(--dc-aff-mist);
+	color: var(--dc-aff-primary);
+}
+
+.dc-aff__pill--cancelled,
+.dc-aff__pill--rejected {
+	background: rgba(220, 80, 80, .12);
+	color: #B23B3B;
+}
+
+.dc-aff__pill--requested {
+	background: rgba(255, 214, 102, .22);
+	color: #8A6400;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+	.dc-aff__cards {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+	.dc-aff__table thead {
+		display: none;
+	}
+
+	.dc-aff__table,
+	.dc-aff__table tbody,
+	.dc-aff__table tr,
+	.dc-aff__table td {
+		display: block;
+		width: 100%;
+	}
+
+	.dc-aff__table tr {
+		margin-bottom: 10px;
+		padding: 6px 0;
+		border: 1px solid var(--dc-aff-soft);
+		border-radius: 14px;
+	}
+
+	.dc-aff__table td {
+		display: flex;
+		justify-content: space-between;
+		gap: 12px;
+		border: 0;
+		padding: 7px 14px;
+	}
+
+	.dc-aff__table td::before {
+		content: attr(data-label);
+		font-size: 12px;
+		font-weight: 800;
+		color: var(--dc-aff-muted);
+	}
+
+	.dc-aff__copy-row {
+		flex-direction: column;
+	}
+
+	.dc-aff__copy-btn {
+		width: 100%;
+	}
+
+	.dc-aff__submit {
+		width: 100%;
+	}
+}
