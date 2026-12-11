@@ -1,8 +1,0 @@
-.dcr-form{background:var(--dc-surface,#fff);border-radius:var(--dc-radius,18px);padding:24px;max-width:640px}
-.dcr-form label{display:block;font-weight:500;font-size:14px;margin-block-end:4px}
-.dcr-form p{margin:0 0 14px}
-.dcr-hp{position:absolute;left:-9999px;height:0;overflow:hidden}
-.dcr-msg{font-size:14px;margin-block-start:6px}
-.dcr-msg.is-ok{color:var(--dc-primary,#0B6B47);font-weight:700}
-.dcr-msg.is-err{color:#B3261E}
-.dcr-product{background:var(--dc-ground,#ECEFF0);padding:8px 14px;border-radius:12px}
