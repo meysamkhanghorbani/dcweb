@@ -1,0 +1,37 @@
+/* Line-art comic style (Appearance > Style). Bold ink outlines, hard offset shadows, halftone paper, same brand colors. */
+.dc-style-comic{--dc-ln:1.5px solid var(--dc-ink);--dc-hard:3px 3px 0 var(--dc-ink);--dc-hard-sm:2px 2px 0 var(--dc-ink)}
+.dc-style-comic .dc-header,.dc-style-comic .dc-header.is-sticky{background:var(--dc-surface);border-block-end:var(--dc-ln);backdrop-filter:none}
+.dc-style-comic .dc-header.is-scrolled{box-shadow:0 4px 0 var(--dc-ink)}
+.dc-style-comic .dc-menu a{font-weight:700}
+.dc-style-comic .dc-menu a:hover,.dc-style-comic .dc-menu .current-menu-item>a{border-color:var(--dc-ink);background:linear-gradient(transparent 62%,var(--dc-neon) 62%)}
+.dc-style-comic .dc-action{border:2px solid var(--dc-ink);background:var(--dc-surface);margin-inline-start:6px}
+.dc-style-comic .dc-action:hover{background:var(--dc-neon)}
+.dc-style-comic .dc-cart-count{border:2px solid var(--dc-ink)}
+
+/* Buttons */
+.dc-style-comic .dc-btn,.dc-style-comic .button,.dc-style-comic button.button,.dc-style-comic input[type=submit],.dc-style-comic .wp-block-button__link,.dc-style-comic .woocommerce a.button,.dc-style-comic .woocommerce button.button,.dc-style-comic .woocommerce input.button{border:var(--dc-ln);box-shadow:var(--dc-hard-sm);color:var(--dc-ink);background:var(--dc-surface);font-weight:800}
+.dc-style-comic .dc-btn--neon,.dc-style-comic .woocommerce button.button.alt,.dc-style-comic .woocommerce a.button.alt,.dc-style-comic .button.alt{background:var(--dc-neon);color:var(--dc-ink)}
+.dc-style-comic .dc-btn:hover,.dc-style-comic .button:hover,.dc-style-comic .woocommerce a.button:hover,.dc-style-comic .woocommerce button.button:hover{background:var(--dc-ink);color:var(--dc-neon);transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--dc-primary)}
+.dc-style-comic .dc-btn:active,.dc-style-comic .button:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--dc-ink)}
+
+/* Cards and panels */
+.dc-style-comic .dc-card,.dc-style-comic .dc-tile,.dc-style-comic .dc-point,.dc-style-comic .dc-entry,.dc-style-comic .dc-filters,.dc-style-comic .woocommerce ul.products li.product,.dc-style-comic .woocommerce div.product .woocommerce-tabs,.dc-style-comic .woocommerce table.shop_table,.dc-style-comic .woocommerce-account .woocommerce-MyAccount-navigation,.dc-style-comic .woocommerce-account .woocommerce-MyAccount-content,.dc-style-comic .woocommerce form.checkout #order_review,.dc-style-comic .woocommerce .cart-collaterals .cart_totals,.dc-style-comic .woocommerce div.product div.images,.dc-style-comic .dcp-card,.dc-style-comic .dcp-stat,.dc-style-comic .dcp-feed li,.dc-style-comic .dcopt-field,.dc-style-comic .woocommerce-account .u-columns .col-1,.dc-style-comic .woocommerce-account .u-columns .col-2{border:var(--dc-ln);box-shadow:var(--dc-hard)}
+.dc-style-comic .woocommerce ul.products li.product:hover,.dc-style-comic .dc-card:hover,.dc-style-comic .dc-tile:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--dc-ink)}
+.dc-style-comic .woocommerce ul.products li.product a img{border-block-end:var(--dc-ln)}
+.dc-style-comic .dcopt-summary{box-shadow:var(--dc-hard)}
+.dc-style-comic .dcp-stat{border-block-end:5px solid var(--dc-accent)}
+
+/* Forms and badges */
+.dc-style-comic input[type=text],.dc-style-comic input[type=email],.dc-style-comic input[type=tel],.dc-style-comic input[type=url],.dc-style-comic input[type=password],.dc-style-comic input[type=search],.dc-style-comic input[type=number],.dc-style-comic select,.dc-style-comic textarea{border:2px solid var(--dc-ink)}
+.dc-style-comic .dc-badge{border:2px solid var(--dc-ink);font-weight:800}
+.dc-style-comic .dc-lang .is-active a{border:2px solid var(--dc-ink)}
+.dc-style-comic .page-numbers{border:2px solid var(--dc-ink)}
+.dc-style-comic .woocommerce-message,.dc-style-comic .woocommerce-info,.dc-style-comic .woocommerce-error{border:var(--dc-ln);border-inline-start-width:8px;box-shadow:var(--dc-hard-sm)}
+
+/* Hero and section accents */
+.dc-style-comic .dc-hero{border-block-end:var(--dc-ln);position:relative;overflow:hidden}
+.dc-style-comic .dc-hero::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(48,200,152,.28) 1.6px,transparent 2px);background-size:14px 14px;mask-image:linear-gradient(to left,#000,transparent 60%);-webkit-mask-image:linear-gradient(to left,#000,transparent 60%)}
+.dc-style-comic .dc-hero__inner{position:relative;z-index:1}
+.dc-style-comic .dc-hero__tile{border:var(--dc-ln);box-shadow:5px 5px 0 var(--dc-accent)}
+.dc-style-comic .dc-section__title{display:inline-block;font-weight:800;background:linear-gradient(transparent 62%,var(--dc-neon) 62%)}
+.dc-style-comic .dc-footer{border-block-start:var(--dc-ln)}
