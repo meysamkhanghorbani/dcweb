@@ -1,0 +1,14 @@
+/* Design tokens. Brand colors are overridden from the Customizer (:root#decorchi-vars). */
+
+:root{
+  --dc-ground:#ECEFF0;--dc-surface:#fff;--dc-ink:#051F20;--dc-forest:#0B2B26;--dc-pine:#163832;--dc-moss:#235347;--dc-sage:#8EB69B;--dc-mist:#DAF1DE;--dc-sand:#EADFCB;--dc-walnut:#6B4A33;--dc-primary:#0B6B47;--dc-accent:#30C898;--dc-neon:#C8FF2E;
+  --dc-muted:#4A5A52;--dc-line:#CDD5D7;--dc-soft:#E1E6E7;--dc-on-primary:#fff;--dc-danger:#B3261E;
+  --dc-radius:20px;--dc-radius-sm:12px;--dc-pill:999px;
+  --dc-shadow:0 10px 30px rgba(7,42,30,.08);--dc-shadow-sm:0 2px 10px rgba(7,42,30,.06);
+  --dc-font:"Vazirmatn","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;--dc-font-en:"Outfit","Segoe UI",system-ui,sans-serif;
+  --dc-container:1180px;--dc-narrow:820px;--dc-gutter:clamp(16px,4vw,28px);
+  --dc-fs-sm:.8125rem;--dc-fs-base:.9375rem;--dc-fs-lg:1.0625rem;
+  --dc-fs-h1:clamp(1.6rem,3vw,2.4rem);--dc-fs-h2:clamp(1.2rem,2vw,1.6rem);--dc-fs-h3:1.05rem;
+  --dc-s1:.25rem;--dc-s2:.5rem;--dc-s3:.75rem;--dc-s4:1rem;--dc-s5:1.5rem;--dc-s6:2rem;--dc-s7:3rem;--dc-s8:5rem;
+  --dc-ease:cubic-bezier(.2,.7,.2,1);--dc-z-header:50;--dc-z-drawer:100;
+}
