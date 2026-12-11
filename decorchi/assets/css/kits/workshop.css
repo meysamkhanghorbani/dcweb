@@ -1,0 +1,103 @@
+/*
+ * Decorchi Workshop component kit.
+ * Layout belongs to the active skin; editorial content belongs to Builder.
+ */
+
+body.dc-kit-workshop {
+	/* The theme's radius control already defines these values on :root. */
+	--dc-radius: inherit;
+	--dc-radius-sm: inherit;
+	--dck-card-radius: var(--dc-radius, 18px);
+	--dck-field-radius: var(--dc-radius-sm, 10px);
+	--dck-pill: 999px;
+	--dck-border: rgba(5, 31, 32, .16);
+	--dck-shadow: 0 8px 24px rgba(5, 31, 32, .07);
+	--dck-focus: var(--dc-primary, #0b6b47);
+	background-color: var(--dc-ground, #f6f4ef);
+	color: var(--dc-ink, #051f20);
+}
+
+.dc-kit-workshop :is(
+	.dc-btn, .dch-btn, .at-btn, .single_add_to_cart_button,
+	.dc-custom-request__submit, .dcr-form button[type="submit"]
+) {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: .5em;
+	min-block-size: 46px;
+	padding-block: .6em;
+	padding-inline: 1.3em;
+	border: 1px solid transparent;
+	border-radius: var(--dck-pill);
+	background-color: var(--dc-primary, #0b6b47);
+	color: #fff;
+	font-family: inherit;
+	font-weight: 700;
+	line-height: 1.5;
+	text-decoration: none;
+}
+
+.dc-kit-workshop :is(.dc-btn--ghost, .at-btn--light) {
+	border-color: var(--dck-border);
+	background-color: var(--dc-surface, #fff);
+	color: var(--dc-ink, #051f20);
+}
+
+/* Warm accent is reserved for the final enquiry action in the brand palette. */
+.dc-kit-workshop .dcr-form button[type="submit"] {
+	background-color: var(--dc-accent, #a75b30);
+	color: var(--dck-accent-text, #fff);
+}
+
+.dc-kit-workshop :is(.dc-b2b__card, .dcp-request, .dc-product-conversion),
+.dc-kit-workshop.woocommerce ul.products li.product,
+.dc-kit-workshop .woocommerce ul.products li.product {
+	border: 1px solid var(--dck-border);
+	border-radius: var(--dck-card-radius);
+	background-color: var(--dc-surface, #fff);
+	box-shadow: var(--dck-shadow);
+}
+
+.dc-kit-workshop :is(.dcr-form, .dc-custom-request__form, .woocommerce form)
+:is(input[type="text"], input[type="email"], input[type="tel"], select, textarea) {
+	max-inline-size: 100%;
+	box-sizing: border-box;
+	border: 1px solid var(--dck-border);
+	border-radius: var(--dck-field-radius);
+	background-color: var(--dc-surface, #fff);
+	color: var(--dc-ink, #051f20);
+	font-family: inherit;
+}
+
+.dc-kit-workshop :is(.dcr-form, .dc-custom-request__form)
+:is(input[type="text"], input[type="email"], input[type="tel"], select) {
+	min-block-size: 44px;
+}
+
+.dc-kit-workshop :is(a, button, input, select, textarea, summary):focus-visible {
+	outline: 3px solid var(--dck-focus);
+	outline-offset: 3px;
+}
+
+.dc-kit-workshop :is(.dch-pills > span, .dc-archive-related a, .dcp-request-status) {
+	border-radius: var(--dck-pill);
+}
+
+.dc-kit-workshop .dc-custom-request,
+.dc-kit-workshop .dc-custom-request__form {
+	box-sizing: border-box;
+	max-inline-size: 100%;
+}
+
+@media (hover: hover) {
+	.dc-kit-workshop :is(.dc-btn, .dch-btn, .dc-custom-request__submit):not(:disabled):hover {
+		box-shadow: var(--dck-shadow);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.dc-kit-workshop :is(.dc-btn, .dch-btn, .dc-custom-request__submit, .at-btn) {
+		transition: none;
+	}
+}
