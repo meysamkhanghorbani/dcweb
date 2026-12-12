@@ -1,0 +1,410 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Decorchi Connect 0.1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Admin events"
+msgstr ""
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Background (does not slow checkout)"
+msgstr ""
+
+msgid "Bot token"
+msgstr ""
+
+msgid "Bot token or API address is missing."
+msgstr ""
+
+msgid "Channel posts"
+msgstr ""
+
+msgid "Chat"
+msgstr ""
+
+msgid "Chats"
+msgstr ""
+
+msgid "Check connection"
+msgstr ""
+
+msgid "Choose a chat from the list (add chats first)."
+msgstr ""
+
+msgid "Choose which events notify you, where, and edit the message. Placeholders in {braces} are replaced; unselected chats default to the first chat."
+msgstr ""
+
+msgid "Clear log"
+msgstr ""
+
+msgid "Connect your messenger to receive order updates and new products there."
+msgstr ""
+
+msgid "Connected to bot @%s"
+msgstr ""
+
+msgid "Connected. You will receive your order updates here. Send /stop to disconnect."
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
+msgid "Contacted"
+msgstr ""
+
+msgid "Could not save your request. Please try again."
+msgstr ""
+
+msgid "Create a page containing the shortcode [decorchi_request] and select it. Product pages then show a \"Request a quote\" button."
+msgstr ""
+
+msgid "Custom order (logo)"
+msgstr ""
+
+msgid "Custom relay (HTTPS)"
+msgstr ""
+
+msgid "Customer"
+msgstr ""
+
+msgid "Customer linking"
+msgstr ""
+
+msgid "Customers and channel"
+msgstr ""
+
+msgid "Customers can link their messenger in My Account"
+msgstr ""
+
+msgid "Daily report"
+msgstr ""
+
+msgid "Decorchi Connect"
+msgstr ""
+
+msgid "Decorchi Connect requires WooCommerce."
+msgstr ""
+
+msgid "Delete data on uninstall"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Details (sizes, colors, logo, deadline)"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnected."
+msgstr ""
+
+msgid "Edit request"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Email (optional)"
+msgstr ""
+
+msgid "Email the shop admin"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Event"
+msgstr ""
+
+msgid "Guest"
+msgstr ""
+
+msgid "HTML"
+msgstr ""
+
+msgid "Immediately"
+msgstr ""
+
+msgid "Internal note"
+msgstr ""
+
+msgid "Leave empty to keep the saved token. Safer: define DCONNECT_BOT_TOKEN in wp-config.php."
+msgstr ""
+
+msgid "Linking needs a webhook so the bot can receive /start. HTTPS is required. Save the connection settings first, then use the buttons below the form."
+msgstr ""
+
+msgid "Log"
+msgstr ""
+
+msgid "Lost"
+msgstr ""
+
+msgid "Low stock"
+msgstr ""
+
+msgid "Message format"
+msgstr ""
+
+msgid "Messages to customers by order status"
+msgstr ""
+
+msgid "Messenger"
+msgstr ""
+
+msgid "Messenger notifications"
+msgstr ""
+
+msgid "Mobile number"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Name or company"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "New order"
+msgstr ""
+
+msgid "New product review"
+msgstr ""
+
+msgid "New products"
+msgstr ""
+
+msgid "New products to linked customers"
+msgstr ""
+
+msgid "New registration"
+msgstr ""
+
+msgid "New request"
+msgstr ""
+
+msgid "Not allowed."
+msgstr ""
+
+msgid "Nothing sent yet."
+msgstr ""
+
+msgid "Notify when an order moves to:"
+msgstr ""
+
+msgid "One per line: Label|chat_id (a group, channel or person). A channel can also be @username. The bot must be a member/admin."
+msgstr ""
+
+msgid "Only for \"Custom relay\". The plugin calls <address>/bot<token>/<method>."
+msgstr ""
+
+msgid "Open the bot and press Start"
+msgstr ""
+
+msgid "Or open the bot %1$s and send: /start %2$s"
+msgstr ""
+
+msgid "Order / quote request"
+msgstr ""
+
+msgid "Order cancelled"
+msgstr ""
+
+msgid "Order status changed (selected statuses)"
+msgstr ""
+
+msgid "Order updates"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Partner"
+msgstr ""
+
+msgid "Partner (pending)"
+msgstr ""
+
+msgid "Partner approved"
+msgstr ""
+
+msgid "Partner request"
+msgstr ""
+
+msgid "Payment completed"
+msgstr ""
+
+msgid "Payment failed"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Plain text"
+msgstr ""
+
+msgid "Please fill in name, a valid mobile number and the details."
+msgstr ""
+
+msgid "Post new products to a channel"
+msgstr ""
+
+msgid "Product"
+msgstr ""
+
+msgid "Product:"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Quantity"
+msgstr ""
+
+msgid "Quantity or budget"
+msgstr ""
+
+msgid "Quoted"
+msgstr ""
+
+msgid "Refund"
+msgstr ""
+
+msgid "Relay API address"
+msgstr ""
+
+msgid "Remove webhook"
+msgstr ""
+
+msgid "Request"
+msgstr ""
+
+msgid "Request a quote"
+msgstr ""
+
+msgid "Request page"
+msgstr ""
+
+msgid "Request type"
+msgstr ""
+
+msgid "Requests"
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "Sample"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Send at hour (site time)"
+msgstr ""
+
+msgid "Send request"
+msgstr ""
+
+msgid "Send test message"
+msgstr ""
+
+msgid "Send to customers who opted in"
+msgstr ""
+
+msgid "Sending"
+msgstr ""
+
+msgid "Session expired. Go back and try again."
+msgstr ""
+
+msgid "Set by the DCONNECT_BOT_TOKEN constant in wp-config.php."
+msgstr ""
+
+msgid "Set webhook"
+msgstr ""
+
+msgid "Silent notifications"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Telegram (api.telegram.org) is blocked in Iran and often unreachable from Iranian hosts. If sending fails, choose Bale, or use a custom HTTPS relay of the Telegram API, or host the site where Telegram is reachable."
+msgstr ""
+
+msgid "Test message from %s"
+msgstr ""
+
+msgid "Test message sent."
+msgstr ""
+
+msgid "Thank you."
+msgstr ""
+
+msgid "The code expires in 30 minutes. Reload this page for a new one."
+msgstr ""
+
+msgid "The page expired. Reload it and send again."
+msgstr ""
+
+msgid "The webhook needs an HTTPS site address."
+msgstr ""
+
+msgid "This code is invalid or expired. Open \"Messenger\" in your account for a new one."
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "To connect, open \"Messenger\" in your account on the shop website and use the code shown there."
+msgstr ""
+
+msgid "Too many requests. Please try again in a few minutes."
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Use Persian digits"
+msgstr ""
+
+msgid "Waiting for moderation"
+msgstr ""
+
+msgid "Webhook"
+msgstr ""
+
+msgid "Webhook is set. Customers can now link their accounts."
+msgstr ""
+
+msgid "Webhook removed."
+msgstr ""
+
+msgid "Wholesale quote"
+msgstr ""
+
+msgid "Won"
+msgstr ""
+
+msgid "Your messenger account is connected."
+msgstr ""
+
+msgid "Your request was received. We will contact you soon."
+msgstr ""
+
+msgid "— none —"
+msgstr ""
+

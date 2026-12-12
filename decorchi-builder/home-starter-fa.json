@@ -1,0 +1,58 @@
+{
+  "schema": "decorchi.home.v1",
+  "name": "دکورچی | خانه آزمایشی کارگاه",
+  "sections": [
+    {
+      "type": "hero",
+      "data": {
+        "eyebrow": "کارگاه دکورچی · ملارد",
+        "title": "دکور چوبی با امضای شما",
+        "title_emphasis": "امضای شما",
+        "lead": "برای خانه یک ساعت چوبی انتخاب کنید، یا برای هدیه سازمانی درباره حکاکی نام و نشان مجموعه‌تان از کارگاه استعلام بگیرید.",
+        "cta_primary_label": "دیدن محصولات",
+        "cta_primary_url": "shop",
+        "cta_secondary_label": "استعلام سفارش سازمانی",
+        "cta_secondary_url": "partners",
+        "pills": [
+          { "label": "ساخت کارگاه ملارد" },
+          { "label": "حکاکی روی محصولات منتخب" }
+        ],
+        "show_scene": true
+      }
+    },
+    {
+      "type": "category_grid",
+      "data": {
+        "eyebrow": "فروشگاه دکورچی",
+        "title": "دنبال چه محصولی می‌گردید؟",
+        "source": "top_level",
+        "limit": 6,
+        "show_all_card": true
+      }
+    },
+    {
+      "type": "featured_products",
+      "data": {
+        "eyebrow": "انتخاب کارگاه",
+        "title": "منتخب دکورچی",
+        "source": "featured",
+        "limit": 4
+      }
+    },
+    {
+      "type": "cta_band",
+      "data": {
+        "theme": "dark",
+        "eyebrow": "سفارش عمده و سازمانی",
+        "title": "برای مجموعه‌تان چه می‌سازیم؟",
+        "title_emphasis": "چه می‌سازیم؟",
+        "lead": "محصول، تعداد تقریبی و تاریخ موردنظرتان را بنویسید تا کارگاه امکان ساخت، حکاکی و بسته‌بندی را بررسی کند.",
+        "cta_primary_label": "فرستادن استعلام",
+        "cta_primary_url": "request",
+        "cta_secondary_label": "شرایط همکاری",
+        "cta_secondary_url": "partners",
+        "sticky_mobile": false
+      }
+    }
+  ]
+}
