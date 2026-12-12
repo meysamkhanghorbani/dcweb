@@ -1,0 +1,248 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Decorchi 0.4.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Accent (mint)"
+msgstr ""
+
+msgid "Account details"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Addresses"
+msgstr ""
+
+msgid "Bale"
+msgstr ""
+
+msgid "Bale URL"
+msgstr ""
+
+msgid "Blog sidebar"
+msgstr ""
+
+msgid "Brand colors"
+msgstr ""
+
+msgid "Breadcrumb"
+msgstr ""
+
+msgid "Cart"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Contact"
+msgstr ""
+
+msgid "Continue shopping"
+msgstr ""
+
+msgid "Decorchi"
+msgstr ""
+
+msgid "Decrease quantity"
+msgstr ""
+
+msgid "Eitaa"
+msgstr ""
+
+msgid "Eitaa URL"
+msgstr ""
+
+msgid "Fast replies"
+msgstr ""
+
+msgid "Filters"
+msgstr ""
+
+msgid "Footer"
+msgstr ""
+
+msgid "Footer column 1"
+msgstr ""
+
+msgid "Footer column 2"
+msgstr ""
+
+msgid "Footer column 3"
+msgstr ""
+
+msgid "Footer menu"
+msgstr ""
+
+msgid "Footer shortcode (e.g. newsletter form)"
+msgstr ""
+
+msgid "Footer text"
+msgstr ""
+
+msgid "Fulfilment lane"
+msgstr ""
+
+msgid "Go to shop"
+msgstr ""
+
+msgid "Ground (page background)"
+msgstr ""
+
+msgid "Hello, I would like to order: %s"
+msgstr ""
+
+msgid "Hero button URL"
+msgstr ""
+
+msgid "Hero button text"
+msgstr ""
+
+msgid "Hero text"
+msgstr ""
+
+msgid "Hero title"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Home page (default layout)"
+msgstr ""
+
+msgid "Increase quantity"
+msgstr ""
+
+msgid "Ink (text and dark areas)"
+msgstr ""
+
+msgid "Instagram"
+msgstr ""
+
+msgid "Instagram URL"
+msgstr ""
+
+msgid "Journal"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Last order and reorder"
+msgstr ""
+
+msgid "Layout"
+msgstr ""
+
+msgid "Made to order"
+msgstr ""
+
+msgid "Menu"
+msgstr ""
+
+msgid "Mobile menu (optional)"
+msgstr ""
+
+msgid "My account"
+msgstr ""
+
+msgid "My orders"
+msgstr ""
+
+msgid "Neon (use sparingly)"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Not set"
+msgstr ""
+
+msgid "Nothing found. Try another search."
+msgstr ""
+
+msgid "Order via WhatsApp"
+msgstr ""
+
+msgid "Out of stock"
+msgstr ""
+
+msgid "Page not found"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Primary"
+msgstr ""
+
+msgid "Primary (deep green)"
+msgstr ""
+
+msgid "Primary menu"
+msgstr ""
+
+msgid "Product filters"
+msgstr ""
+
+msgid "Ready to ship"
+msgstr ""
+
+msgid "Sale"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Search products and pages"
+msgstr ""
+
+msgid "Search results for: %s"
+msgstr ""
+
+msgid "Shop"
+msgstr ""
+
+msgid "Shop filters"
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid "Skip to content"
+msgstr ""
+
+msgid "Social links"
+msgstr ""
+
+msgid "Sticky header"
+msgstr ""
+
+msgid "Telegram"
+msgstr ""
+
+msgid "Telegram URL"
+msgstr ""
+
+msgid "Telegram username"
+msgstr ""
+
+msgid "The page may have moved. Search or return to the shop."
+msgstr ""
+
+msgid "Top bar menu"
+msgstr ""
+
+msgid "WhatsApp"
+msgstr ""
+
+msgid "WhatsApp number (digits, with country code)"
+msgstr ""
+
+msgid "products"
+msgstr ""
+

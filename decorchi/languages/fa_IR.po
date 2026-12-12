@@ -1,0 +1,250 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Decorchi 0.4.0\n"
+"Language: fa_IR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Accent (mint)"
+msgstr "مکمل (نعنایی)"
+
+msgid "Account details"
+msgstr "اطلاعات حساب"
+
+msgid "Address"
+msgstr "آدرس"
+
+msgid "Addresses"
+msgstr "آدرس‌ها"
+
+msgid "Bale"
+msgstr "بله"
+
+msgid "Bale URL"
+msgstr "آدرس بله"
+
+msgid "Blog sidebar"
+msgstr "سایدبار وبلاگ"
+
+msgid "Brand colors"
+msgstr "رنگ‌های برند"
+
+msgid "Breadcrumb"
+msgstr "مسیر صفحه"
+
+msgid "Cart"
+msgstr "سبد خرید"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Contact"
+msgstr "تماس"
+
+msgid "Continue shopping"
+msgstr "ادامه خرید"
+
+msgid "Decorchi"
+msgstr "دکورچی"
+
+msgid "Decrease quantity"
+msgstr "کاهش تعداد"
+
+msgid "Eitaa"
+msgstr "ایتا"
+
+msgid "Eitaa URL"
+msgstr "آدرس ایتا"
+
+msgid "Fast replies"
+msgstr "پاسخ سریع"
+
+msgid "Filters"
+msgstr "فیلترها"
+
+msgid "Footer"
+msgstr "فوتر"
+
+msgid "Footer column 1"
+msgstr "ستون ۱ فوتر"
+
+msgid "Footer column 2"
+msgstr "ستون ۲ فوتر"
+
+msgid "Footer column 3"
+msgstr "ستون ۳ فوتر"
+
+msgid "Footer menu"
+msgstr "منوی فوتر"
+
+msgid "Footer shortcode (e.g. newsletter form)"
+msgstr "شورت‌کد فوتر (مثلاً فرم خبرنامه)"
+
+msgid "Footer text"
+msgstr "متن فوتر"
+
+msgid "Fulfilment lane"
+msgstr "مسیر تأمین"
+
+msgid "Go to shop"
+msgstr "رفتن به فروشگاه"
+
+msgid "Ground (page background)"
+msgstr "زمینه (پس‌زمینه صفحه)"
+
+msgid "Hello, I would like to order: %s"
+msgstr "سلام، می‌خواهم سفارش بدهم: %s"
+
+msgid "Hero button URL"
+msgstr "لینک دکمه هیرو"
+
+msgid "Hero button text"
+msgstr "متن دکمه هیرو"
+
+msgid "Hero text"
+msgstr "متن هیرو"
+
+msgid "Hero title"
+msgstr "عنوان هیرو"
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "Home page (default layout)"
+msgstr "صفحه اصلی (چیدمان پیش‌فرض)"
+
+msgid "Increase quantity"
+msgstr "افزایش تعداد"
+
+msgid "Ink (text and dark areas)"
+msgstr "مرکب (متن و بخش‌های تیره)"
+
+msgid "Instagram"
+msgstr "اینستاگرام"
+
+msgid "Instagram URL"
+msgstr "آدرس اینستاگرام"
+
+msgid "Journal"
+msgstr "مجله"
+
+msgid "Language"
+msgstr "زبان"
+
+msgid "Last order and reorder"
+msgstr "آخرین سفارش و سفارش دوباره"
+
+msgid "Layout"
+msgstr "چیدمان"
+
+msgid "Made to order"
+msgstr "ساخت اختصاصی"
+
+msgid "Menu"
+msgstr "منو"
+
+msgid "Mobile menu (optional)"
+msgstr "منوی موبایل (اختیاری)"
+
+msgid "My account"
+msgstr "حساب من"
+
+msgid "My orders"
+msgstr "سفارش‌های من"
+
+msgid "Neon (use sparingly)"
+msgstr "نئون (کم استفاده شود)"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "Not set"
+msgstr "تنظیم نشده"
+
+msgid "Nothing found. Try another search."
+msgstr "چیزی پیدا نشد. عبارت دیگری را جستجو کنید."
+
+msgid "Order via WhatsApp"
+msgstr "سفارش از واتساپ"
+
+msgid "Out of stock"
+msgstr "ناموجود"
+
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+msgid "Phone"
+msgstr "تلفن"
+
+msgid "Previous"
+msgstr "قبلی"
+
+msgid "Primary"
+msgstr "اصلی"
+
+msgid "Primary (deep green)"
+msgstr "اصلی (سبز عمیق)"
+
+msgid "Primary menu"
+msgstr "منوی اصلی"
+
+msgid "Product filters"
+msgstr "فیلتر محصولات"
+
+msgid "Ready to ship"
+msgstr "آماده ارسال"
+
+msgid "Sale"
+msgstr "تخفیف"
+
+msgid "Search"
+msgstr "جستجو"
+
+msgid "Search products and pages"
+msgstr "جستجوی محصولات و صفحات"
+
+msgid "Search results for: %s"
+msgstr "نتایج جستجو برای: %s"
+
+msgid "Shop"
+msgstr "فروشگاه"
+
+msgid "Shop filters"
+msgstr "فیلترهای فروشگاه"
+
+msgid "Sign in"
+msgstr "ورود"
+
+msgid "Skip to content"
+msgstr "پرش به محتوا"
+
+msgid "Social links"
+msgstr "شبکه‌های اجتماعی"
+
+msgid "Sticky header"
+msgstr "هدر چسبان"
+
+msgid "Telegram"
+msgstr "تلگرام"
+
+msgid "Telegram URL"
+msgstr "آدرس تلگرام"
+
+msgid "Telegram username"
+msgstr "نام کاربری تلگرام"
+
+msgid "The page may have moved. Search or return to the shop."
+msgstr "ممکن است صفحه جابه‌جا شده باشد. جستجو کنید یا به فروشگاه برگردید."
+
+msgid "Top bar menu"
+msgstr "منوی نوار بالا"
+
+msgid "WhatsApp"
+msgstr "واتساپ"
+
+msgid "WhatsApp number (digits, with country code)"
+msgstr "شماره واتساپ (فقط عدد، با کد کشور)"
+
+msgid "products"
+msgstr "محصول"
+
