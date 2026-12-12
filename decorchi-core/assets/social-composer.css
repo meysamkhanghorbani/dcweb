@@ -1,0 +1,154 @@
+/* Decorchi social composer metabox. */
+
+.dc-soc {
+	display: grid;
+	grid-template-columns: 1fr 220px;
+	gap: 18px;
+}
+
+.dc-soc__controls {
+	grid-column: 1;
+}
+
+.dc-soc__image {
+	grid-column: 2;
+	grid-row: 1 / span 2;
+	text-align: center;
+}
+
+.dc-soc__image img {
+	width: 100%;
+	border-radius: 12px;
+	border: 1px solid #e2e4e7;
+	margin-bottom: 10px;
+}
+
+.dc-soc__image--empty {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	border: 1px dashed #c9ccd1;
+	border-radius: 12px;
+	color: #6b7280;
+	font-size: 13px;
+}
+
+.dc-soc__field {
+	margin: 0 0 12px;
+}
+
+.dc-soc__field label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.dc-soc__field input[type="text"],
+.dc-soc__field textarea {
+	width: 100%;
+}
+
+.dc-soc__field--check label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-weight: 400;
+}
+
+.dc-soc__refresh {
+	margin-top: 4px;
+}
+
+.dc-soc__cards {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 14px;
+	margin-top: 6px;
+}
+
+.dc-soc__card {
+	border: 1px solid #e2e4e7;
+	border-radius: 12px;
+	overflow: hidden;
+	background: #fff;
+}
+
+.dc-soc__card-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 12px;
+	color: #fff;
+}
+
+.dc-soc__card--instagram .dc-soc__card-head {
+	background: linear-gradient(135deg, #C46CBF, #F2A4A4 70%, #FDE5C8);
+}
+
+.dc-soc__card--telegram .dc-soc__card-head {
+	background: linear-gradient(135deg, #0B81C1, #2AABEE);
+}
+
+.dc-soc__card--bale .dc-soc__card-head {
+	background: linear-gradient(135deg, #0B6B47, #0E7A52);
+}
+
+.dc-soc__card-head b {
+	font-size: 14px;
+}
+
+.dc-soc__copy {
+	border: 0;
+	border-radius: 999px;
+	padding: 4px 12px;
+	background: rgba(255, 255, 255, .9);
+	color: #111;
+	font-size: 12px;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.dc-soc__copy.is-copied {
+	background: #111;
+	color: #fff;
+}
+
+.dc-soc__text {
+	width: 100%;
+	border: 0;
+	padding: 12px;
+	font-size: 13px;
+	line-height: 1.9;
+	resize: vertical;
+	background: #fff;
+}
+
+.dc-soc__text:focus {
+	outline: 2px solid rgba(11, 107, 71, .4);
+	outline-offset: -2px;
+}
+
+.dc-soc__note {
+	grid-column: 1 / -1;
+	margin: 0;
+	color: #6b7280;
+	font-size: 12px;
+}
+
+@media (max-width: 960px) {
+	.dc-soc {
+		grid-template-columns: 1fr;
+	}
+
+	.dc-soc__image {
+		grid-column: 1;
+		grid-row: auto;
+	}
+
+	.dc-soc__cards {
+		grid-template-columns: 1fr;
+	}
+}
