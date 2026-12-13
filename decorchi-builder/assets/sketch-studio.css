@@ -1,0 +1,247 @@
+/* Decorchi Sketch Studio: light pencil-sketch personalization. */
+
+.dcb-sketch {
+	display: grid;
+	grid-template-columns: minmax(0, .9fr) minmax(360px, 1.1fr);
+	align-items: center;
+	gap: clamp(26px, 5vw, 64px);
+}
+
+.dcb-sketch__lead {
+	max-width: 520px;
+	margin: 0 0 22px;
+	color: var(--dcb-muted, #62706A);
+	font-size: clamp(14px, 1.2vw, 17px);
+	line-height: 1.9;
+}
+
+.dcb-sketch__choose {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 20px;
+}
+
+.dcb-sketch__chip {
+	padding: 9px 16px;
+	border-radius: 999px;
+	border: 1px solid rgba(5, 31, 32, .12);
+	background: rgba(255, 255, 255, .7);
+	color: var(--dcb-ink, #051F20);
+	font: inherit;
+	font-weight: 700;
+	font-size: 13px;
+	cursor: pointer;
+	transition: background .18s, color .18s, transform .18s;
+}
+
+.dcb-sketch__chip[aria-selected="true"] {
+	background: var(--dcb-ink, #051F20);
+	color: #fff;
+	transform: translateY(-1px);
+}
+
+.dcb-sketch__field {
+	display: block;
+	margin-bottom: 18px;
+}
+
+.dcb-sketch__field span {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 12px;
+	font-weight: 800;
+	letter-spacing: .04em;
+	color: var(--dcb-muted, #62706A);
+}
+
+.dcb-sketch__text {
+	width: 100%;
+	max-width: 420px;
+	padding: 13px 16px;
+	border: 1px solid rgba(5, 31, 32, .12);
+	border-radius: 14px;
+	background: rgba(255, 255, 255, .82);
+	font: inherit;
+	font-size: 15px;
+	outline: none;
+	transition: border-color .18s, box-shadow .18s;
+}
+
+.dcb-sketch__text:focus {
+	border-color: var(--dcb-primary, #0B6B47);
+	box-shadow: 0 0 0 4px rgba(11, 107, 71, .12);
+}
+
+.dcb-sketch__tones {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 26px;
+}
+
+.dcb-sketch__tone {
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	border: 2px solid #fff;
+	background: var(--tone, #B9825B);
+	box-shadow: 0 0 0 1px rgba(5, 31, 32, .14), 0 6px 14px rgba(5, 31, 32, .14);
+	cursor: pointer;
+	transition: transform .16s, box-shadow .16s;
+}
+
+.dcb-sketch__tone[aria-pressed="true"] {
+	transform: scale(1.12);
+	box-shadow: 0 0 0 2px var(--dcb-primary, #0B6B47), 0 6px 16px rgba(5, 31, 32, .2);
+}
+
+/* Stage */
+
+.dcb-sketch__stage {
+	position: relative;
+}
+
+.dcb-sketch__scene {
+	position: relative;
+	aspect-ratio: 1 / 1;
+	border-radius: var(--dcb-radius-xl, 36px);
+	background:
+		radial-gradient(circle at 50% 36%, rgba(255, 255, 255, .95), rgba(246, 244, 239, .9) 60%),
+		linear-gradient(160deg, rgba(232, 215, 190, .5), rgba(218, 241, 222, .4));
+	box-shadow: var(--dcb-shadow, 0 28px 90px rgba(5, 31, 32, .12));
+	overflow: hidden;
+	perspective: 1100px;
+}
+
+.dcb-sketch__paper {
+	position: absolute;
+	inset: 0;
+	background-image:
+		linear-gradient(rgba(5, 31, 32, .05) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(5, 31, 32, .05) 1px, transparent 1px);
+	background-size: 26px 26px;
+	mask-image: radial-gradient(circle at 50% 46%, #000, transparent 72%);
+	opacity: .5;
+}
+
+.dcb-sketch__obj {
+	position: absolute;
+	inset: 10% 12%;
+	margin: 0;
+	display: grid;
+	place-items: center;
+	opacity: 0;
+	visibility: hidden;
+	transform: rotateY(0deg);
+	transform-style: preserve-3d;
+	transition: opacity .35s ease, transform .5s cubic-bezier(.2, .7, .2, 1);
+}
+
+.dcb-sketch__obj.is-active {
+	opacity: 1;
+	visibility: visible;
+}
+
+.dcb-sketch__img {
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: contain;
+	/* pencil-sketch look via filters, no extra asset */
+	filter:
+		grayscale(1)
+		contrast(1.35)
+		brightness(1.06);
+	mix-blend-mode: multiply;
+	transition: filter .3s ease;
+}
+
+/* tone overlay injected via CSS variable on the figure */
+.dcb-sketch__obj::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: var(--tone, transparent);
+	mix-blend-mode: color;
+	opacity: var(--tone-strength, 0);
+	pointer-events: none;
+	transition: opacity .3s ease, background .3s ease;
+	border-radius: 18px;
+}
+
+.dcb-sketch__engrave {
+	position: absolute;
+	inset-inline: 0;
+	inset-block-start: 58%;
+	text-align: center;
+	font-weight: 800;
+	font-size: clamp(14px, 2.4vw, 22px);
+	letter-spacing: .02em;
+	color: #3a2a1b;
+	mix-blend-mode: multiply;
+	text-shadow: 0 1px 0 rgba(255, 255, 255, .4);
+	padding-inline: 12%;
+	pointer-events: none;
+	opacity: .92;
+}
+
+.dcb-sketch__rotate {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 14px;
+	margin-top: 16px;
+}
+
+.dcb-sketch__rot {
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 1px solid rgba(5, 31, 32, .12);
+	background: rgba(255, 255, 255, .8);
+	color: var(--dcb-ink, #051F20);
+	font-size: 22px;
+	line-height: 1;
+	cursor: pointer;
+	transition: background .18s, transform .18s;
+}
+
+.dcb-sketch__rot:hover {
+	background: #fff;
+	transform: translateY(-2px);
+}
+
+.dcb-sketch__hint {
+	font-size: 12px;
+	font-weight: 700;
+	color: var(--dcb-muted, #62706A);
+}
+
+/* Responsive */
+
+@media (max-width: 1080px) {
+	.dcb-sketch {
+		grid-template-columns: 1fr;
+	}
+
+	.dcb-sketch__stage {
+		order: -1;
+		max-width: 520px;
+		margin-inline: auto;
+	}
+}
+
+@media (max-width: 480px) {
+	.dcb-sketch__text {
+		max-width: 100%;
+	}
+
+	.dcb-sketch__cta {
+		width: 100%;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.dcb-sketch__obj {
+		transition: opacity .2s ease;
+	}
+}
