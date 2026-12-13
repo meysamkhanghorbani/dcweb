@@ -1,0 +1,37 @@
+.dcc-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:900px;margin:16px 0}
+.dcc-card{background:#fff;border:1px solid #c3c4c7;border-radius:8px;padding:16px;text-decoration:none;color:#1d2327;display:flex;flex-direction:column;gap:4px}
+.dcc-card b{font-size:26px}
+.dcc-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dcc-terms{max-height:170px;overflow:auto;border:1px solid #dcdcde;background:#fff;padding:8px 12px}
+.dcc-terms label{display:block;padding:2px 0}
+@media (max-width:900px){.dcc-cols{grid-template-columns:1fr}}
+
+/* ---- Decorchi admin navigation bar ---- */
+.dcc-nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 -20px 16px;padding:10px 20px;background:#fff;border-bottom:1px solid #dcdcde;position:sticky;top:32px;z-index:50}
+.dcc-nav__brand{font-weight:800;color:#0B5561;margin-inline-end:10px;font-size:15px}
+.dcc-nav__a{padding:6px 14px;border-radius:999px;text-decoration:none;color:#1d2327;font-size:13px;font-weight:600;background:#f0f0f1}
+.dcc-nav__a:hover{background:#dff1ef;color:#0B5561}
+.dcc-nav__a.is-on{background:#0B5561;color:#fff}
+@media (max-width:782px){.dcc-nav{top:46px;margin:0 -10px 12px;padding:8px 10px}}
+
+/* ---- access matrix and role cards ---- */
+.dcc-roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0 22px}
+.dcc-role{background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:14px}
+.dcc-role h3{margin:0 0 4px;font-size:14px} .dcc-role b{font-size:22px;color:#0B5561}
+.dcc-role p{margin:6px 0 0;color:#50575e;font-size:12px;line-height:1.7}
+.dcc-matrix{border-collapse:separate;border-spacing:0;background:#fff;border:1px solid #dcdcde;border-radius:12px;overflow:hidden;width:100%;max-width:1100px}
+.dcc-matrix th,.dcc-matrix td{padding:10px 12px;border-bottom:1px solid #f0f0f1;text-align:center;font-size:12px}
+.dcc-matrix th:first-child,.dcc-matrix td:first-child{text-align:start;min-width:230px}
+.dcc-matrix thead th{background:#f6f7f7;font-weight:700}
+.dcc-matrix tr:last-child td{border-bottom:0}
+.dcc-matrix small{display:block;color:#646970;font-weight:400;margin-top:2px}
+.dcc-matrix .is-locked{opacity:.6}
+
+/* ---- kit editor ---- */
+.dcc-kits{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:14px 0}
+.dcc-kitcard{background:#fff;border:2px solid #dcdcde;border-radius:14px;padding:16px;display:grid;gap:8px;cursor:pointer}
+.dcc-kitcard input{margin:0} .dcc-kitcard.is-on{border-color:#0B5561;box-shadow:0 0 0 3px rgba(11,85,97,.15)}
+.dcc-kitcard h3{margin:0;font-size:16px} .dcc-kitcard p{margin:0;color:#50575e;font-size:12px;line-height:1.7}
+.dcc-tokens{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;max-width:1000px}
+.dcc-tokens label{display:grid;gap:4px;font-weight:600;font-size:12px}
+.dcc-preview{margin-top:18px;border:1px dashed #c3c4c7;border-radius:14px;padding:14px;background:#fbfbfb;overflow:auto}

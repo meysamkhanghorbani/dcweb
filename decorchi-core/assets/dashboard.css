@@ -1,0 +1,34 @@
+/* Dashboard v2 layout. Components come from the active UI kit (dk-*). */
+.dcd{display:grid;gap:var(--ag-sp-data,22px)}
+.dcd h3{margin:0 0 10px;font-size:1rem}
+.dcd-hero{display:grid;grid-template-columns:1fr minmax(200px,280px);gap:20px;align-items:center}
+.dcd-hero h2{margin:8px 0 4px;font-size:1.4rem}.dcd-hero p{margin:0 0 14px;color:var(--ag-muted,#5a6a6a)}
+.dcd-complete{display:grid;gap:8px;text-decoration:none;color:inherit}
+.dcd-complete small{color:var(--ag-muted,#5a6a6a);font-size:.75rem}
+.dcd-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--ag-sp-data,22px)}
+.dcd-two:empty{display:none}
+.dcd-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--ag-sp-controls,16px)}
+.dcd-kpi{display:grid;gap:6px;align-content:start}
+.dcd-kpi>span:nth-child(2){font-size:.8rem;color:var(--ag-muted,#5a6a6a)}
+.dcd-kpi b{font-size:1.3rem;color:var(--ag-primary,#0B5561)}
+.dcd-actions .dk-list li{justify-content:space-between}
+.dcd-actions .dk-list li b{flex:1;font-size:.85rem;font-weight:700}
+.dcd-actions .dk-card__ico{margin:0;width:34px;height:34px}
+.dcd-sub{margin:8px 0 0;font-size:.8rem}
+.dcd-car{position:relative}
+.dcd-car h3{margin-block-end:4px}
+.dcd-offers__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:var(--ag-sp-controls,16px)}
+.dcd-comm__row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;margin:8px 0 14px}
+.dcd-comm__row span{display:block;font-size:.75rem;color:var(--ag-muted,#5a6a6a)}
+.dcd-comm__row b{font-size:1.05rem}
+.dcp-donut{width:150px;height:150px;transform:rotate(0)}
+.dcs-stats{display:grid;gap:var(--ag-sp-data,22px)}
+.dcs-split{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.dcs-bars{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dcs-bars li{display:grid;gap:4px;font-size:.82rem}
+.dcs-bars li span{display:flex;justify-content:space-between}
+.dcs-bars i{display:block;height:8px;border-radius:99px;background:var(--ag-primary,#0B5561);width:var(--w,0)}
+.dcs-bars .bar{height:8px;border-radius:99px;background:var(--ag-base,#eee);box-shadow:var(--ag-sh-inset,none);overflow:hidden}
+@media (max-width:720px){.dcd-hero{grid-template-columns:1fr}.dcs-split{grid-template-columns:1fr;justify-items:center}}
+.dcd-kpi .dk-badge{justify-self:start}
+.dcd-kpi small{color:var(--ag-muted,#5a6a6a)}
